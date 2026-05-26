@@ -4,6 +4,7 @@ import email
 import html
 import json
 import os
+import platform
 import re
 import sqlite3
 import sys
@@ -79,15 +80,17 @@ def _find_latest_sid(log_text: str, func_name: str) -> str:
 
 
 def _device_meta(log_text: str, cookies: Dict[str, str]) -> Dict[str, str]:
+    system_name = (platform.system() or "desktop").lower()
+    system_version = platform.mac_ver()[0] or platform.release() or "unknown"
     meta = {
         "_deviceId": cookies["_deviceId"],
-        "_device": "macOS",
-        "_systemVersion": "15.7.5",
-        "_system": "mac",
-        "_manufacturer": "Apple",
-        "_deviceName": "macOS",
+        "_device": "desktop",
+        "_systemVersion": system_version,
+        "_system": system_name,
+        "_manufacturer": "generic",
+        "_deviceName": "desktop",
         "_appName": "sirius-desktop",
-        "_version": "1.62.2",
+        "_version": "unknown",
     }
     m = re.search(
         r'"_device":"([^"]+)".*?"_systemVersion":"([^"]+)".*?"_deviceName":"([^"]+)".*?"_appName":"([^"]+)".*?"_version":"([^"]+)"',
