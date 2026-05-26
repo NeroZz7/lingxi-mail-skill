@@ -26,23 +26,23 @@ description: 复用本机 `网易灵犀办公.app` 当前登录态管理企业�
 python tools/lingxi_mail.py status
 python tools/lingxi_mail.py folders
 python tools/lingxi_mail.py list --limit 10
-python tools/lingxi_mail.py list --query CASETiFY --limit 20
-python tools/lingxi_mail.py show ABcAxgCqKVAGeHDux5Vltqpt
-python tools/lingxi_mail.py body ABcAxgCqKVAGeHDux5Vltqpt --max-chars 4000
-python tools/lingxi_mail.py mark ABcAxgCqKVAGeHDux5Vltqpt --read
-python tools/lingxi_mail.py mark ABcAxgCqKVAGeHDux5Vltqpt --unread
-python tools/lingxi_mail.py move ABcAxgCqKVAGeHDux5Vltqpt --folder-id 4
-python tools/lingxi_mail.py delete ABcAxgCqKVAGeHDux5Vltqpt
-python tools/lingxi_mail.py delete ABcAxgCqKVAGeHDux5Vltqpt --hard
+python tools/lingxi_mail.py list --query keyword --limit 20
+python tools/lingxi_mail.py show <message_id>
+python tools/lingxi_mail.py body <message_id> --max-chars 4000
+python tools/lingxi_mail.py mark <message_id> --read
+python tools/lingxi_mail.py mark <message_id> --unread
+python tools/lingxi_mail.py move <message_id> --folder-id 4
+python tools/lingxi_mail.py delete <message_id>
+python tools/lingxi_mail.py delete <message_id> --hard
 python tools/lingxi_mail.py send --to you@example.com --subject "测试" --body "hello"
 python tools/lingxi_mail.py send --to you@example.com --subject "测试草稿" --body "hello" --draft
-python tools/lingxi_mail.py reply ABcAxgCqKVAGeHDux5Vltqpt --body "收到"
-python tools/lingxi_mail.py reply ABcAxgCqKVAGeHDux5Vltqpt --body "收到" --draft
+python tools/lingxi_mail.py reply <message_id> --body "收到"
+python tools/lingxi_mail.py reply <message_id> --body "收到" --draft
 python tools/lingxi_mail.py attachments --limit 20
-python tools/lingxi_mail.py attachments --message-id AC2AeQC-KbImCetDOMd9Q4qU
-python tools/lingxi_mail.py cached AC2AeQC-KbImCetDOMd9Q4qU
-python tools/lingxi_mail.py export-cached AC2AeQC-KbImCetDOMd9Q4qU workspace/lingxi-export
-python tools/lingxi_mail.py eml AC2AeQC-KbImCetDOMd9Q4qU --max-chars 4000
+python tools/lingxi_mail.py attachments --message-id <message_id>
+python tools/lingxi_mail.py cached <message_id>
+python tools/lingxi_mail.py export-cached <message_id> workspace/lingxi-export
+python tools/lingxi_mail.py eml <message_id> --max-chars 4000
 python tools/lingxi_mail.py list --json
 ```
 
