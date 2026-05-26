@@ -30,12 +30,7 @@
 - 本地存在灵犀客户端 Cookies 和日志
 - Python 3
 - `requests`
-
-默认读取这些路径：
-
-- `~/Library/Application Support/sirius-desktop/Partitions/sirius/Cookies`
-- `~/Library/Application Support/sirius-desktop/logs`
-- `~/Library/Application Support/sirius-desktop/download`
+- 默认读取灵犀客户端本地数据目录
 
 ## 快速开始
 

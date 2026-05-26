@@ -16,8 +16,7 @@ description: 复用本机 `网易灵犀办公.app` 当前登录态管理企业�
 
 复用本机 `网易灵犀办公.app` 的本地登录态：
 
-- Cookie: `~/Library/Application Support/sirius-desktop/Partitions/sirius/Cookies`
-- 日志: `~/Library/Application Support/sirius-desktop/logs/*.log`
+- 本地 Cookie 和日志：默认从灵犀客户端本地数据目录读取
 - CLI: `python tools/lingxi_mail.py`
 
 ## 常用命令
